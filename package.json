@@ -25,7 +25,9 @@
     "release:docs": "ts-node scripts/releaseDocs latest",
     "build:cli": "pnpm --filter grapesjs-cli build",
     "build:docs:api": "pnpm --filter @grapesjs/docs docs:api",
-    "build:docs": "pnpm --filter @grapesjs/docs build"
+    "build:docs": "pnpm --filter @grapesjs/docs build",
+    "dev:docs-next": "pnpm --filter @grapesjs/docs-next dev",
+    "build:docs-next": "pnpm --filter @grapesjs/docs-next build"
   },
   "devDependencies": {
     "@babel/cli": "7.27.0",
